@@ -41,6 +41,13 @@ Household Cross Border Trip list
 | Tecate (SR 188) Port of Entry                                   | 28      | 3.3    |
 | Cross-border Terminal, Tijuana Intl Airport (pedestrian only)   | 43      | 5.1    |
 | Other                                                           | 35      | 4.2    |
+| `purpose`                                                       |         |        |
+| Drop-off/pick-up someone (e.g., at Tijuana Intl Airport)        | 24      | 2.9    |
+| Social (visit friends/family)                                   | 289     | 34.4   |
+| Leisure/recreation/vacation                                     | 270     | 32.1   |
+| Work/business-related                                           | 62      | 7.4    |
+| Personal business (e.g., medical appointment)                   | 162     | 19.3   |
+| Other                                                           | 34      | 4.0    |
 
 
 <a href="#top">Go To Top</a>
