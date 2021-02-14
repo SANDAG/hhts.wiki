@@ -5,11 +5,11 @@ Household Cross Border Trip list
 | --- | --- |
 | `border_trip_id` | unique surrogate key |
 | `household_id` | unique identifier of household |
-| `border_mode_<<1-4>>` | mode of cross border trip |
-| `border_poe_<<1-4>>` | cross border point of entry |
-| `border_purpose_<<1-4>>` | purpose of cross border trip |
-| `border_duration_<<1-4>>` | duration of cross border trip |
-| `border_party_<<1-4>>` | party size of cross border trip |
+| `mode` | mode of cross border trip |
+| `port_of_entry` | cross border point of entry |
+| `purpose` | purpose of cross border trip |
+| `duration` | duration of cross border trip |
+| `party_size` | party size of cross border trip |
 
 
 ## Missings Report
