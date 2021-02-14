@@ -19,7 +19,7 @@ Note that the Python project can be easily altered to output cleaned datasets to
 ## SQL Tables and Views
 | Name | Description | 
 | --- | --- |
-| `[hhtbs2016].[border_trips]` | household cross border trip list|
+| <a href="HHTBS-2016-Dataset:-Household-Border-Trips">`[hhtbs2016].[border_trips]`</a> | household cross border trip list|
 | `[hhtbs2016].[day]` | person day-level trip diary data-set |
 | `[hhtbs2016].[households]` | household list |
 | `[hhtbs2016].[intercept]` | active transportation intercept survey |
