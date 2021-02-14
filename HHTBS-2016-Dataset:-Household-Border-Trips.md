@@ -26,7 +26,15 @@ Household Cross Border Trip list
 
 
 ## Categorical Variables Values Report
-
+| Field                                                           | Count   | Pct.   |
+|-----------------------------------------------------------------|:-------:|:------:|
+| `mode`                                                          |         |        |
+| My own vehicle (or motorcycle)                                  | 522     | 62.1   |
+| Other vehicle (e.g., rental, carshare, taxi, work car, friends) | 103     | 12.2   |
+| Bus/shuttle                                                     | 56      | 6.7    |
+| Walking (or biking)                                             | 160     | 19.0   |
+| Airplane (or helicopter)                                        | 0       | 0.0    |
+| Other way of traveling                                          | 0       | 0.0    |
 
 
 <a href="#top">Go To Top</a>
