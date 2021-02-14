@@ -48,6 +48,18 @@ Household Cross Border Trip list
 | Work/business-related                                           | 62      | 7.4    |
 | Personal business (e.g., medical appointment)                   | 162     | 19.3   |
 | Other                                                           | 34      | 4.0    |
+| `duration`                                                      |         |        |
+| Less than 1 day                                                 | 603     | 71.7   |
+| 1-2 days                                                        | 151     | 18.0   |
+| 3-5 days                                                        | 53      | 6.3    |
+| 6-10 days                                                       | 24      | 2.9    |
+| More than 10 days                                               | 10      | 1.2    |
+| `party_size`                                                    |         |        |
+| 1 (I traveled alone)                                            | 251     | 29.8   |
+| 2 persons total                                                 | 304     | 36.1   |
+| 3 persons total                                                 | 121     | 14.4   |
+| 4 persons total                                                 | 90      | 10.7   |
+| 5 or more persons total (including me)                          | 75      | 8.9    |
 
 
 <a href="#top">Go To Top</a>
