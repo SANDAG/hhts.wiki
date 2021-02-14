@@ -5,6 +5,7 @@ Household Cross Border Trip list
 | --- | --- |
 | `border_trip_id` | unique surrogate key |
 | `household_id` | unique identifier of household |
+| `trip_id` | unique trip id within household |
 | `mode` | mode of cross border trip |
 | `port_of_entry` | cross border point of entry |
 | `purpose` | purpose of cross border trip |
