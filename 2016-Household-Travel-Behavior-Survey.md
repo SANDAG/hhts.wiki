@@ -7,7 +7,7 @@ The Python project also includes a utility to load the cleaned household travel 
 * Use the environment.yml file located in the python folder to create the hhtbs2016 Python virtual environment and set as the project interpreter
 * Run python\main.py directly from the python folder
 
-Note that the Python project can be easily altered to output cleaned datasets to flat-file destinations instead of SANDAGs SQL environment.
+Note that the Python project can be easily altered to output cleaned datasets to flat-file destinations instead of SANDAGs SQL environment. See SQL Tables and Views links for links to detailed dataset documentation.
 
 ## Python
 | File | Description | 
@@ -19,15 +19,15 @@ Note that the Python project can be easily altered to output cleaned datasets to
 ## SQL Tables and Views
 | Name | Description | 
 | --- | --- |
-| `[hhtbs2016].[day]` | Table of series 13 TAZs identified as freight distribution hubs |
-| `[rp_2021].[mobility_hubs]` | Table of series 13 MGRAs identified as mobility hubs |
-| `[rp_2021].[particulate_matter_grid]` | Table holding a representation of the San Diego region broken into a square polygon grid |
-| `[rp_2021].[results]` | Table holding results from 2021 regional plan measures |
-
-## Output Datasets
-| File | Description | 
-| --- | --- |
-| | |
+| `[hhtbs2016].[border_trips]` | household cross border trip list|
+| `[hhtbs2016].[day]` | person day-level trip diary data-set |
+| `[hhtbs2016].[households]` | household list |
+| `[hhtbs2016].[intercept]` | active transportation intercept survey |
+| `[hhtbs2016].[location_lines]` | trip paths built from ordered trip location point data |
+| `[hhtbs2016].[location_points]` | ordered trip location point data |
+| `[hhtbs2016].[persons]` | persons list |
+| `[hhtbs2016].[trips]` | person trip list |
+| `[hhtbs2016].[vehicles]` | household vehicle list |
 
 
 <a href="#top">Go To Top</a>
