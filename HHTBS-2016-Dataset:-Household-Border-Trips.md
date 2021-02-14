@@ -35,6 +35,12 @@ Household Cross Border Trip list
 | Walking (or biking)                                             | 160     | 19.0   |
 | Airplane (or helicopter)                                        | 0       | 0.0    |
 | Other way of traveling                                          | 0       | 0.0    |
+| `port_of_entry`                                                 |         |        |
+| Otay Mesa (SR-905) Port of Entry                                | 117     | 13.9   |
+| San Ysidro (I-5/I-805) Port of Entry                            | 618     | 73.5   |
+| Tecate (SR 188) Port of Entry                                   | 28      | 3.3    |
+| Cross-border Terminal, Tijuana Intl Airport (pedestrian only)   | 43      | 5.1    |
+| Other                                                           | 35      | 4.2    |
 
 
 <a href="#top">Go To Top</a>
