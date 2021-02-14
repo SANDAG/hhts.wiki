@@ -7,7 +7,7 @@ The Python project also includes a utility to load the cleaned household travel 
 * Use the environment.yml file located in the python folder to create the hhtbs2016 Python virtual environment and set as the project interpreter
 * Run python\main.py directly from the python folder
 
-Note that the Python project can be easily altered to output cleaned datasets to flat-file destinations instead of SANDAGs SQL environment. See SQL Tables and Views links for links to detailed dataset documentation.
+Note that the Python project can be easily altered to output cleaned datasets to flat-file destinations instead of SANDAGs SQL environment.
 
 ## Python
 | File | Description | 
@@ -19,7 +19,7 @@ Note that the Python project can be easily altered to output cleaned datasets to
 ## SQL Tables and Views
 | Name | Description | 
 | --- | --- |
-| <a href="HHTBS-2016-Dataset:-Household-Border-Trips">`[hhtbs2016].[border_trips]`</a> | household cross border trip list|
+| `[hhtbs2016].[border_trips]` | household cross border trip list |
 | `[hhtbs2016].[day]` | person day-level trip diary data-set |
 | `[hhtbs2016].[households]` | household list |
 | `[hhtbs2016].[intercept]` | active transportation intercept survey |
