@@ -79,3 +79,36 @@ Person day-level trip diary
 | deliver_work                     |         48011 |           14386 |           23.1 |
 | weight_household_multiday_factor |         61179 |            1218 |            2   |
 | weight_person_multiday_456x      |         61179 |            1218 |            2   |
+
+
+## Categorical Variables Values Report
+| Field                                                           | Count   | Pct.   |
+|-----------------------------------------------------------------|:-------:|:------:|
+| `travel_day_of_week`                                            |         |        |
+| Monday                                                          | 8331    | 13.4   |
+| Tuesday                                                         | 9658    | 15.5   |
+| Wednesday                                                       | 9708    | 15.6   |
+| Thursday                                                        | 9707    | 15.6   |
+| Friday                                                          | 8331    | 13.4   |
+| Saturday                                                        | 8331    | 13.4   |
+| Sunday                                                          | 8331    | 13.4   |
+| Missing                                                         | 0       | 0.0    |
+| `data_source`                                                   |         |        |
+| rMove                                                           | 58317   | 93.5   |
+| Online                                                          | 4080    | 6.5    |
+| Missing                                                         | 0       | 0.0    |
+| `completed_household_survey`                                    |         |        |
+| No                                                              | 17555   | 28.1   |
+| Yes                                                             | 43624   | 69.9   |
+| Not Applicable                                                  | 1218    | 2.0    |
+| Missing                                                         | 0       | 0.0    |
+| `completed_person_survey`                                       |         |        |
+| No                                                              | 8684    | 13.9   |
+| Yes                                                             | 53713   | 86.1   |
+| Missing                                                         | 0       | 0.0    |
+| `survey_status`                                                 |         |        |
+| Diary/daily summary survey not complete                         | 2124    | 3.4    |
+| Diary/daily summary survey complete                             | 49822   | 79.8   |
+| Diary/daily summary survey not asked                            | 10451   | 16.7   |
+| Not Applicable                                                  | 0       | 0.0    |
+
