@@ -333,3 +333,147 @@ Household list
 | A few times a week                                              | 109     | 1.7    |
 | Daily or more                                                   | 15      | 0.2    |
 | Not Applicable                                                  | 4932    | 78.3   |
+| `use_car_navigation`                                            |         |        |
+| No                                                              | 4368    | 69.3   |
+| Yes                                                             | 1932    | 30.7   |
+| Missing                                                         | 0       | 0.0    |
+| `freq_car_navigation`                                           |         |        |
+| Less than once a week                                           | 981     | 15.6   |
+| A few times a week                                              | 687     | 10.9   |
+| Daily or more                                                   | 264     | 4.2    |
+| Not Applicable                                                  | 4368    | 69.3   |
+| `use_511sd`                                                     |         |        |
+| No                                                              | 6017    | 95.5   |
+| Yes                                                             | 283     | 4.5    |
+| Missing                                                         | 0       | 0.0    |
+| `freq_511sd`                                                    |         |        |
+| Less than once a week                                           | 217     | 3.4    |
+| A few times a week                                              | 53      | 0.8    |
+| Daily or more                                                   | 13      | 0.2    |
+| Not Applicable                                                  | 6017    | 95.5   |
+| `use_apple_maps`                                                |         |        |
+| No                                                              | 5034    | 79.9   |
+| Yes                                                             | 1266    | 20.1   |
+| Missing                                                         | 0       | 0.0    |
+| `freq_apple_maps`                                               |         |        |
+| Less than once a week                                           | 489     | 7.8    |
+| A few times a week                                              | 591     | 9.4    |
+| Daily or more                                                   | 186     | 3.0    |
+| Not Applicable                                                  | 5034    | 79.9   |
+| `use_car2go`                                                    |         |        |
+| No                                                              | 6207    | 98.5   |
+| Yes                                                             | 93      | 1.5    |
+| Missing                                                         | 0       | 0.0    |
+| `freq_car2go`                                                   |         |        |
+| Less than once a week                                           | 84      | 1.3    |
+| A few times a week                                              | 6       | 0.1    |
+| Daily or more                                                   | 3       | 0.0    |
+| Not Applicable                                                  | 6207    | 98.5   |
+| `use_google_maps`                                               |         |        |
+| No                                                              | 1342    | 21.3   |
+| Yes                                                             | 4958    | 78.7   |
+| Missing                                                         | 0       | 0.0    |
+| `freq_google_maps`                                              |         |        |
+| Less than once a week                                           | 1892    | 30.0   |
+| A few times a week                                              | 2053    | 32.6   |
+| Daily or more                                                   | 1013    | 16.1   |
+| Not Applicable                                                  | 1342    | 21.3   |
+| `use_icommutesd`                                                |         |        |
+| No                                                              | 6236    | 99.0   |
+| Yes                                                             | 64      | 1.0    |
+| Missing                                                         | 0       | 0.0    |
+| `freq_icommutesd`                                               |         |        |
+| Less than once a week                                           | 56      | 0.9    |
+| A few times a week                                              | 5       | 0.1    |
+| Daily or more                                                   | 3       | 0.0    |
+| Not Applicable                                                  | 6236    | 99.0   |
+| `use_lyft`                                                      |         |        |
+| No                                                              | 5414    | 85.9   |
+| Yes                                                             | 886     | 14.1   |
+| Missing                                                         | 0       | 0.0    |
+| `freq_lyft`                                                     |         |        |
+| Less than once a week                                           | 748     | 11.9   |
+| A few times a week                                              | 129     | 2.0    |
+| Daily or more                                                   | 9       | 0.1    |
+| Not Applicable                                                  | 5414    | 85.9   |
+| `use_mapmyride`                                                 |         |        |
+| No                                                              | 5906    | 93.7   |
+| Yes                                                             | 394     | 6.3    |
+| Missing                                                         | 0       | 0.0    |
+| `freq_mapmyride`                                                |         |        |
+| Less than once a week                                           | 234     | 3.7    |
+| A few times a week                                              | 132     | 2.1    |
+| Daily or more                                                   | 28      | 0.4    |
+| Not Applicable                                                  | 5906    | 93.7   |
+| `use_mapquest`                                                  |         |        |
+| No                                                              | 4533    | 72.0   |
+| Yes                                                             | 1767    | 28.0   |
+| Missing                                                         | 0       | 0.0    |
+| `freq_mapquest`                                                 |         |        |
+| Less than once a week                                           | 1382    | 21.9   |
+| A few times a week                                              | 345     | 5.5    |
+| Daily or more                                                   | 40      | 0.6    |
+| Not Applicable                                                  | 4533    | 72.0   |
+| `use_sdmts`                                                     |         |        |
+| No                                                              | 5177    | 82.2   |
+| Yes                                                             | 1123    | 17.8   |
+| Missing                                                         | 0       | 0.0    |
+| `freq_sdmts`                                                    |         |        |
+| Less than once a week                                           | 892     | 14.2   |
+| A few times a week                                              | 179     | 2.8    |
+| Daily or more                                                   | 52      | 0.8    |
+| Not Applicable                                                  | 5177    | 82.2   |
+| `use_nctd`                                                      |         |        |
+| No                                                              | 5908    | 93.8   |
+| Yes                                                             | 392     | 6.2    |
+| Missing                                                         | 0       | 0.0    |
+| `freq_nctd`                                                     |         |        |
+| Less than once a week                                           | 347     | 5.5    |
+| A few times a week                                              | 38      | 0.6    |
+| Daily or more                                                   | 7       | 0.1    |
+| Not Applicable                                                  | 5908    | 93.8   |
+| `use_waze`                                                      |         |        |
+| No                                                              | 4996    | 79.3   |
+| Yes                                                             | 1304    | 20.7   |
+| Missing                                                         | 0       | 0.0    |
+| `freq_waze`                                                     |         |        |
+| Less than once a week                                           | 633     | 10.0   |
+| A few times a week                                              | 379     | 6.0    |
+| Daily or more                                                   | 292     | 4.6    |
+| Not Applicable                                                  | 4996    | 79.3   |
+| `use_uber`                                                      |         |        |
+| No                                                              | 4751    | 75.4   |
+| Yes                                                             | 1549    | 24.6   |
+| Missing                                                         | 0       | 0.0    |
+| `freq_uber`                                                     |         |        |
+| Less than once a week                                           | 1352    | 21.5   |
+| A few times a week                                              | 181     | 2.9    |
+| Daily or more                                                   | 16      | 0.3    |
+| Not Applicable                                                  | 4751    | 75.4   |
+| `use_other_tool`                                                |         |        |
+| No                                                              | 5821    | 92.4   |
+| Yes                                                             | 479     | 7.6    |
+| Missing                                                         | 0       | 0.0    |
+| `freq_other_tool`                                               |         |        |
+| Less than once a week                                           | 252     | 4.0    |
+| A few times a week                                              | 142     | 2.3    |
+| Daily or more                                                   | 85      | 1.3    |
+| Not Applicable                                                  | 5821    | 92.4   |
+| `use_no_navigation_tools`                                       |         |        |
+| No                                                              | 6026    | 95.7   |
+| Yes                                                             | 274     | 4.3    |
+| Missing                                                         | 0       | 0.0    |
+| `freq_cross_border`                                             |         |        |
+| 0                                                               | 5752    | 91.3   |
+| 1                                                               | 304     | 4.8    |
+| 2                                                               | 99      | 1.6    |
+| 3                                                               | 46      | 0.7    |
+| 4                                                               | 18      | 0.3    |
+| 5                                                               | 21      | 0.3    |
+| 6                                                               | 5       | 0.1    |
+| 7                                                               | 0       | 0.0    |
+| 8                                                               | 6       | 0.1    |
+| 9                                                               | 1       | 0.0    |
+| 10+                                                             | 24      | 0.4    |
+| Do not know                                                     | 24      | 0.4    |
+| Missing                                                         | 0       | 0.0    |
