@@ -74,5 +74,73 @@ Household list
 
 
 ## Missings Report
-| Field            |   Valid Count |   Missing Count |   Pct. Missing |
-|------------------|:-------------:|:---------------:|:--------------:|
+| Field                      |   Valid Count |   Missing Count |   Pct. Missing |
+|----------------------------|:-------------:|:---------------:|:--------------:|
+| household_id               |          6300 |               0 |            0   |
+| sample_segment             |          6300 |               0 |            0   |
+| sample_group               |          6300 |               0 |            0   |
+| travel_date_start          |          6284 |              16 |            0.3 |
+| recruit_survey_where       |          6199 |             101 |            1.6 |
+| recruit_survey_mobile      |          6300 |               0 |            0   |
+| recruit_survey_start       |          6300 |               0 |            0   |
+| recruit_survey_end         |          6300 |               0 |            0   |
+| number_rmove_participants  |          6300 |               0 |            0   |
+| participate_future_studies |          5426 |             874 |           13.9 |
+| household_completed        |          6300 |               0 |            0   |
+| completed_days             |          6300 |               0 |            0   |
+| language                   |          6300 |               0 |            0   |
+| language_other             |          6300 |               0 |            0   |
+| persons                    |          6300 |               0 |            0   |
+| adults                     |          6300 |               0 |            0   |
+| children                   |          6300 |               0 |            0   |
+| workers                    |          6300 |               0 |            0   |
+| vehicles                   |          6300 |               0 |            0   |
+| bicycles                   |          6300 |               0 |            0   |
+| has_share_car              |          6300 |               0 |            0   |
+| has_share_bicycle          |          6300 |               0 |            0   |
+| has_share_vanpool          |          6300 |               0 |            0   |
+| address                    |          6300 |               0 |            0   |
+| latitude                   |          6300 |               0 |            0   |
+| longitude                  |          6300 |               0 |            0   |
+| shape                      |          6300 |               0 |            0   |
+| residence_duration         |          6300 |               0 |            0   |
+| residence_tenure_status    |          6300 |               0 |            0   |
+| residence_type             |          6300 |               0 |            0   |
+| income_category_detailed   |          6300 |               0 |            0   |
+| income_category_broad      |          6300 |               0 |            0   |
+| use_paper_maps             |          6300 |               0 |            0   |
+| freq_paper_maps            |          1368 |            4932 |           78.3 |
+| use_car_navigation         |          6300 |               0 |            0   |
+| freq_car_navigation        |          1932 |            4368 |           69.3 |
+| use_511sd                  |          6300 |               0 |            0   |
+| freq_511sd                 |           283 |            6017 |           95.5 |
+| use_apple_maps             |          6300 |               0 |            0   |
+| freq_apple_maps            |          1266 |            5034 |           79.9 |
+| use_car2go                 |          6300 |               0 |            0   |
+| freq_car2go                |            93 |            6207 |           98.5 |
+| use_google_maps            |          6300 |               0 |            0   |
+| freq_google_maps           |          4958 |            1342 |           21.3 |
+| use_icommutesd             |          6300 |               0 |            0   |
+| freq_icommutesd            |            64 |            6236 |           99   |
+| use_lyft                   |          6300 |               0 |            0   |
+| freq_lyft                  |           886 |            5414 |           85.9 |
+| use_mapmyride              |          6300 |               0 |            0   |
+| freq_mapmyride             |           394 |            5906 |           93.7 |
+| use_mapquest               |          6300 |               0 |            0   |
+| freq_mapquest              |          1767 |            4533 |           72   |
+| use_sdmts                  |          6300 |               0 |            0   |
+| freq_sdmts                 |          1123 |            5177 |           82.2 |
+| use_nctd                   |          6300 |               0 |            0   |
+| freq_nctd                  |           392 |            5908 |           93.8 |
+| use_waze                   |          6300 |               0 |            0   |
+| freq_waze                  |          1304 |            4996 |           79.3 |
+| use_uber                   |          6300 |               0 |            0   |
+| freq_uber                  |          1549 |            4751 |           75.4 |
+| use_other_tool             |          6300 |               0 |            0   |
+| specify_other_tool         |          6300 |               0 |            0   |
+| freq_other_tool            |           479 |            5821 |           92.4 |
+| use_no_navigation_tools    |          6300 |               0 |            0   |
+| freq_cross_border          |          6300 |               0 |            0   |
+| weight_household_initial   |          6199 |             101 |            1.6 |
+| weight_household_4x        |          6199 |             101 |            1.6 |
+| weight_household_456x      |          6199 |             101 |            1.6 |
