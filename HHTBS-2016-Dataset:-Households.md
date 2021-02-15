@@ -71,3 +71,8 @@ Household list
 | `weight_household_initial` | initial household expansion weight |
 | `weight_household_4x` | household weight with maximum of 4x initial weight |
 | `weight_household_456x` | household weight recommended for use |
+
+
+## Missings Report
+| Field            |   Valid Count |   Missing Count |   Pct. Missing |
+|------------------|:-------------:|:---------------:|:--------------:|
