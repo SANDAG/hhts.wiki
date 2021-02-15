@@ -111,4 +111,90 @@ Person day-level trip diary
 | Diary/daily summary survey complete                             | 49822   | 79.8   |
 | Diary/daily summary survey not asked                            | 10451   | 16.7   |
 | Not Applicable                                                  | 0       | 0.0    |
+| `proxy`                                                         |         |        |
+| No                                                              | 2530    | 4.1    |
+| Present while other member filled out survey                    | 728     | 1.2    |
+| Not present while other member filled out survey                | 822     | 1.3    |
+| Not Applicable                                                  | 58317   | 93.5   |
+| `made_trips`                                                    |         |        |
+| Yes                                                             | 53938   | 86.4   |
+| No                                                              | 8459    | 13.6   |
+| Missing                                                         | 0       | 0.0    |
+| `no_trips_reason_1`                                             |         |        |
+| Did travel, but rMove did not collect any trips                 | 1250    | 2.0    |
+| Not scheduled to work/took day off                              | 1048    | 1.7    |
+| Worked at home (for pay)                                        | 424     | 0.7    |
+| Worked around home (not for pay)                                | 1746    | 2.8    |
+| Kids were on school vacation/break                              | 72      | 0.1    |
+| No available transportation                                     | 91      | 0.1    |
+| Was sick or caring for another person                           | 628     | 1.0    |
+| Was waiting for visitor/delivery                                | 68      | 0.1    |
+| Other reason (no reason given)                                  | 0       | 0.0    |
+| Stayed on base all day                                          | 0       | 0.0    |
+| Other reason                                                    | 906     | 1.5    |
+| Participant non-response                                        | 880     | 1.4    |
+| Technical error                                                 | 0       | 0.0    |
+| Missing                                                         | 2033    | 3.3    |
+| Not Applicable                                                  | 53251   | 85.3   |
+| `no_trips_reason_2`                                             |         |        |
+| Did travel, but rMove did not collect any trips                 | 0       | 0.0    |
+| Not scheduled to work/took day off                              | 28      | 0.0    |
+| Worked at home (for pay)                                        | 0       | 0.0    |
+| Worked around home (not for pay)                                | 16      | 0.0    |
+| Kids were on school vacation/break                              | 1       | 0.0    |
+| No available transportation                                     | 0       | 0.0    |
+| Was sick or caring for another person                           | 5       | 0.0    |
+| Was waiting for visitor/delivery                                | 1       | 0.0    |
+| Other reason (no reason given)                                  | 0       | 0.0    |
+| Stayed on base all day                                          | 0       | 0.0    |
+| Other reason                                                    | 6       | 0.0    |
+| Participant non-response                                        | 0       | 0.0    |
+| Technical error                                                 | 0       | 0.0    |
+| Not Applicable                                                  | 62340   | 99.9   |
+| `start_location`                                                |         |        |
+| Home                                                            | 3893    | 6.2    |
+| Work (Primary)                                                  | 25      | 0.0    |
+| Work (Second Jobs)                                              | 2       | 0.0    |
+| Other                                                           | 159     | 0.3    |
+| Not Applicable                                                  | 58317   | 93.5   |
+| Missing                                                         | 1       | 0.0    |
+| `end_location`                                                  |         |        |
+| Home                                                            | 3871    | 6.2    |
+| Work (Primary)                                                  | 25      | 0.0    |
+| Work (Second Jobs)                                              | 0       | 0.0    |
+| Other                                                           | 184     | 0.3    |
+| Not Applicable                                                  | 58317   | 93.5   |
+| Missing                                                         | 0       | 0.0    |
+| `toll_road`                                                     |         |        |
+| Yes                                                             | 1859    | 3.0    |
+| No                                                              | 38431   | 61.6   |
+| Participant non-response                                        | 1961    | 3.1    |
+| Technical error                                                 | 0       | 0.0    |
+| Not Applicable                                                  | 20146   | 32.3   |
+| `toll_road_express`                                             |         |        |
+| No                                                              | 39072   | 62.6   |
+| Yes                                                             | 1201    | 1.9    |
+| Participant non-response                                        | 1977    | 3.2    |
+| Technical error                                                 | 0       | 0.0    |
+| Not Applicable                                                  | 20147   | 32.3   |
+| `deliver_package`                                               |         |        |
+| No                                                              | 40750   | 65.3   |
+| Yes                                                             | 7260    | 11.6   |
+| Participant non-response                                        | 2143    | 3.4    |
+| Technical error                                                 | 0       | 0.0    |
+| Not Applicable                                                  | 12244   | 19.6   |
+| `deliver_food`                                                  |         |        |
+| No                                                              | 46090   | 73.9   |
+| Yes                                                             | 1920    | 3.1    |
+| Participant non-response                                        | 2143    | 3.4    |
+| Technical error                                                 | 0       | 0.0    |
+| Not Applicable                                                  | 12244   | 19.6   |
+| `deliver_work`                                                  |         |        |
+| No                                                              | 42648   | 68.3   |
+| Yes                                                             | 5363    | 8.6    |
+| Participant non-response                                        | 2142    | 3.4    |
+| Technical error                                                 | 0       | 0.0    |
+| Not Applicable                                                  | 12244   | 19.6   |
 
+
+<a href="#top">Go To Top</a>
