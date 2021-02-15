@@ -252,3 +252,84 @@ Household list
 | 6                                                               | 10      | 0.2    |
 | 7+                                                              | 9       | 0.1    |
 | Missing                                                         | 0       | 0.0    |
+| `bicycles`                                                      |         |        |
+| 0                                                               | 3042    | 48.3   |
+| 1                                                               | 1302    | 20.7   |
+| 2                                                               | 1053    | 16.7   |
+| 3                                                               | 418     | 6.6    |
+| 4                                                               | 275     | 4.4    |
+| 5                                                               | 115     | 1.8    |
+| 6                                                               | 57      | 0.9    |
+| 7                                                               | 21      | 0.3    |
+| 8                                                               | 17      | 0.3    |
+| 9                                                               | 0       | 0.0    |
+| 10+                                                             | 0       | 0.0    |
+| Missing                                                         | 0       | 0.0    |
+| `has_share_car`                                                 |         |        |
+| No                                                              | 6109    | 97.0   |
+| Yes                                                             | 191     | 3.0    |
+| Missing                                                         | 0       | 0.0    |
+| `has_share_bicycle`                                             |         |        |
+| No                                                              | 6275    | 99.6   |
+| Yes                                                             | 25      | 0.4    |
+| Missing                                                         | 0       | 0.0    |
+| `has_share_vanpool`                                             |         |        |
+| No                                                              | 6279    | 99.7   |
+| Yes                                                             | 21      | 0.3    |
+| Missing                                                         | 0       | 0.0    |
+| `residence_duration`                                            |         |        |
+| Less than a year                                                | 661     | 10.5   |
+| Between 1 and 2 years                                           | 672     | 10.7   |
+| Between 2 and 3 years                                           | 557     | 8.8    |
+| Between 3 and 5 years                                           | 779     | 12.4   |
+| Between 5 and 10 years                                          | 1027    | 16.3   |
+| Between 10 and 20 years                                         | 1333    | 21.2   |
+| More than 20 years                                              | 1271    | 20.2   |
+| Missing                                                         | 0       | 0.0    |
+| `residence_tenure_status`                                       |         |        |
+| Own/Buying (paying mortgage)                                    | 3669    | 58.2   |
+| Rent                                                            | 2454    | 39.0   |
+| Provided by job or military                                     | 30      | 0.5    |
+| Other                                                           | 80      | 1.3    |
+| Prefer not to answer                                            | 67      | 1.1    |
+| Missing                                                         | 0       | 0.0    |
+| `residence_type`                                                |         |        |
+| Single-family house (detached house)                            | 2905    | 46.1   |
+| Townhouse (attached house)                                      | 616     | 9.8    |
+| Building with 3 or fewer apartments/condos                      | 217     | 3.4    |
+| Building with 4 or more apartments/condos                       | 2339    | 37.1   |
+| Mobile home/trailer                                             | 188     | 3.0    |
+| Dorm, barracks, or institutional housing                        | 20      | 0.3    |
+| Other (including boat, RV, van, etc.)                           | 15      | 0.2    |
+| Missing                                                         | 0       | 0.0    |
+| `income_category_detailed`                                      |         |        |
+| Under $15,000                                                   | 446     | 7.1    |
+| $15,000-$29,999                                                 | 549     | 8.7    |
+| $30,000-$44,999                                                 | 565     | 9.0    |
+| $45,000-$59,999                                                 | 586     | 9.3    |
+| $60,000-$74,999                                                 | 550     | 8.7    |
+| $75,000-$99,999                                                 | 790     | 12.5   |
+| $100,000-$124,999                                               | 644     | 10.2   |
+| $125,000-$149,999                                               | 415     | 6.6    |
+| $150,000-$199,999                                               | 440     | 7.0    |
+| $200,000-$249,999                                               | 208     | 3.3    |
+| $250,000 or more                                                | 209     | 3.3    |
+| Prefer not to answer                                            | 898     | 14.3   |
+| Missing                                                         | 0       | 0.0    |
+| `income_category_broad`                                         |         |        |
+| Under $30,000                                                   | 1030    | 16.3   |
+| $30,000-$59,999                                                 | 1197    | 19.0   |
+| $60,000-$99,999                                                 | 1406    | 22.3   |
+| $100,000-$149,999                                               | 1118    | 17.7   |
+| $150,000 or more                                                | 925     | 14.7   |
+| Prefer not to answer                                            | 624     | 9.9    |
+| Missing                                                         | 0       | 0.0    |
+| `use_paper_maps`                                                |         |        |
+| No                                                              | 4932    | 78.3   |
+| Yes                                                             | 1368    | 21.7   |
+| Missing                                                         | 0       | 0.0    |
+| `freq_paper_maps`                                               |         |        |
+| Less than once a week                                           | 1244    | 19.7   |
+| A few times a week                                              | 109     | 1.7    |
+| Daily or more                                                   | 15      | 0.2    |
+| Not Applicable                                                  | 4932    | 78.3   |
