@@ -144,3 +144,111 @@ Household list
 | weight_household_initial   |          6199 |             101 |            1.6 |
 | weight_household_4x        |          6199 |             101 |            1.6 |
 | weight_household_456x      |          6199 |             101 |            1.6 |
+
+
+## Categorical Variables Values Report
+| Field                                                           | Count   | Pct.   |
+|-----------------------------------------------------------------|:-------:|:------:|
+| `sample_segment`                                                |         |        |
+| AT segment                                                      | 101     | 1.6    |
+| Hispanic oversample                                             | 495     | 7.9    |
+| Other oversample                                                | 479     | 7.6    |
+| Regular                                                         | 2983    | 47.3   |
+| Transportation oversample                                       | 2242    | 35.6   |
+| Missing                                                         | 0       | 0.0    |
+| `sample_group`                                                  |         |        |
+| Group 1: rMove only                                             | 3912    | 62.1   |
+| Group 3: Online diary only                                      | 2077    | 33.0   |
+| Group 4: Split HH: some rMove, some online diary                | 210     | 3.3    |
+| Group 5: AT/Intercept (rMove only)                              | 101     | 1.6    |
+| Missing                                                         | 0       | 0.0    |
+| `recruit_survey_where`                                          |         |        |
+| Recruit survey completed online                                 | 5650    | 89.7   |
+| Recruit survey completed via call center                        | 549     | 8.7    |
+| Not Applicable                                                  | 101     | 1.6    |
+| Missing                                                         | 0       | 0.0    |
+| `recruit_survey_mobile`                                         |         |        |
+| Recruit survey was not completed on mobile device               | 5399    | 85.7   |
+| Recruit survey was completed on mobile device                   | 901     | 14.3   |
+| Missing                                                         | 0       | 0.0    |
+| `participate_future_studies`                                    |         |        |
+| Yes                                                             | 5024    | 79.7   |
+| No                                                              | 402     | 6.4    |
+| Missing                                                         | 874     | 13.9   |
+| `household_completed`                                           |         |        |
+| No                                                              | 24      | 0.4    |
+| Yes                                                             | 6276    | 99.6   |
+| Missing                                                         | 0       | 0.0    |
+| `language`                                                      |         |        |
+| English                                                         | 6239    | 99.0   |
+| Spanish                                                         | 49      | 0.8    |
+| Other                                                           | 12      | 0.2    |
+| Missing                                                         | 0       | 0.0    |
+| `persons`                                                       |         |        |
+| 0                                                               | 0       | 0.0    |
+| 1                                                               | 2520    | 40.0   |
+| 2                                                               | 2411    | 38.3   |
+| 3                                                               | 645     | 10.2   |
+| 4                                                               | 510     | 8.1    |
+| 5                                                               | 154     | 2.4    |
+| 6                                                               | 47      | 0.7    |
+| 7                                                               | 8       | 0.1    |
+| 8                                                               | 2       | 0.0    |
+| 9                                                               | 1       | 0.0    |
+| 10                                                              | 1       | 0.0    |
+| 11                                                              | 0       | 0.0    |
+| 12+                                                             | 1       | 0.0    |
+| Missing                                                         | 0       | 0.0    |
+| `adults`                                                        |         |        |
+| 0                                                               | 0       | 0.0    |
+| 1                                                               | 2703    | 42.9   |
+| 2                                                               | 3147    | 50.0   |
+| 3                                                               | 330     | 5.2    |
+| 4                                                               | 83      | 1.3    |
+| 5                                                               | 29      | 0.5    |
+| 6                                                               | 5       | 0.1    |
+| 7                                                               | 2       | 0.0    |
+| 8                                                               | 0       | 0.0    |
+| 9                                                               | 0       | 0.0    |
+| 10                                                              | 0       | 0.0    |
+| 11                                                              | 1       | 0.0    |
+| 12+                                                             | 0       | 0.0    |
+| Missing                                                         | 0       | 0.0    |
+| `children`                                                      |         |        |
+| 0                                                               | 5149    | 81.7   |
+| 1                                                               | 549     | 8.7    |
+| 2                                                               | 447     | 7.1    |
+| 3                                                               | 118     | 1.9    |
+| 4                                                               | 31      | 0.5    |
+| 5                                                               | 5       | 0.1    |
+| 6                                                               | 0       | 0.0    |
+| 7                                                               | 1       | 0.0    |
+| 8                                                               | 0       | 0.0    |
+| 9                                                               | 0       | 0.0    |
+| 10                                                              | 0       | 0.0    |
+| 11+                                                             | 0       | 0.0    |
+| Missing                                                         | 0       | 0.0    |
+| `workers`                                                       |         |        |
+| 0                                                               | 1943    | 30.8   |
+| 1                                                               | 2580    | 41.0   |
+| 2                                                               | 1616    | 25.7   |
+| 3                                                               | 122     | 1.9    |
+| 4                                                               | 26      | 0.4    |
+| 5                                                               | 13      | 0.2    |
+| 6                                                               | 0       | 0.0    |
+| 7                                                               | 0       | 0.0    |
+| 8                                                               | 0       | 0.0    |
+| 9                                                               | 0       | 0.0    |
+| 10                                                              | 0       | 0.0    |
+| 11+                                                             | 0       | 0.0    |
+| Missing                                                         | 0       | 0.0    |
+| `vehicles`                                                      |         |        |
+| 0                                                               | 496     | 7.9    |
+| 1                                                               | 2633    | 41.8   |
+| 2                                                               | 2295    | 36.4   |
+| 3                                                               | 631     | 10.0   |
+| 4                                                               | 191     | 3.0    |
+| 5                                                               | 35      | 0.6    |
+| 6                                                               | 10      | 0.2    |
+| 7+                                                              | 9       | 0.1    |
+| Missing                                                         | 0       | 0.0    |
