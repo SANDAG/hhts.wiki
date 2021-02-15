@@ -3,6 +3,7 @@ Person day-level trip diary
 ## Dataset Fields
 | Field | Description | 
 | --- | --- |
+| `day_id` | unique surrogate key |
 | `person_id` | unique identifier of person |
 | `household_id` | unique identifier of household |
 | `travel_date` | date of travel |
