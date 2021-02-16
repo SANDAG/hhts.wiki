@@ -1,29 +1,16 @@
 Household Cross Border Trip list
 
 ## Dataset Fields
-| Field | Description | 
-| --- | --- |
-| `border_trip_id` | unique surrogate key |
-| `household_id` | unique identifier of household |
-| `trip_id` | unique trip id within household |
-| `mode` | mode of cross border trip |
-| `port_of_entry` | cross border point of entry |
-| `purpose` | purpose of cross border trip |
-| `duration` | duration of cross border trip |
-| `party_size` | party size of cross border trip |
-
-
-## Missings Report
-| Field            |   Valid Count |   Missing Count |   Pct. Missing |
-|------------------|:-------------:|:---------------:|:--------------:|
-| `border_trip_id` |           841 |               0 |              0 |
-| `household_id`   |           841 |               0 |              0 |
-| `trip_id`        |           841 |               0 |              0 |
-| `mode`           |           841 |               0 |              0 |
-| `port_of_entry`  |           841 |               0 |              0 |
-| `purpose`        |           841 |               0 |              0 |
-| `duration`       |           841 |               0 |              0 |
-| `party_size`     |           841 |               0 |              0 |
+| Field | Description | Valid Count | Missing Count | Pct. Missing |
+| --- | --- | :-: | :-: | :-: |
+| `border_trip_id` | unique surrogate key | 841 | 0 | 0 |
+| `household_id` | unique identifier of household | 841 | 0 | 0 |
+| `trip_id` | unique trip id within household | 841 | 0 | 0 |
+| `mode` | mode of cross border trip | 841 | 0 | 0 |
+| `port_of_entry` | cross border point of entry | 841 | 0 | 0 |
+| `purpose` | purpose of cross border trip | 841 | 0 | 0 |
+| `duration` | duration of cross border trip | 841 | 0 | 0 |
+| `party_size` | party size of cross border trip | 841 | 0 | 0 |
 
 
 ## Categorical Variables Values Report
