@@ -189,7 +189,7 @@ Trip list
 ## Categorical Variables Values Report
 | Field                                                   | Count   | Pct.   |
 |---------------------------------------------------------|---------|--------|
-| travel_day_of_week                                      |         |        |
+| `travel_day_of_week`                                    |         |        |
 | Monday                                                  | 37083   | 12.6   |
 | Tuesday                                                 | 43660   | 14.9   |
 | Wednesday                                               | 46465   | 15.8   |
@@ -199,27 +199,27 @@ Trip list
 | Sunday                                                  | 34284   | 11.7   |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 0       | 0.0    |
-| data_source                                             |         |        |
+| `data_source`                                           |         |        |
 | rMove                                                   | 278155  | 94.7   |
 | Online                                                  | 15432   | 5.3    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 0       | 0.0    |
-| completed_trip_survey                                   |         |        |
+| `completed_trip_survey`                                 |         |        |
 | No                                                      | 15134   | 5.2    |
 | Yes                                                     | 278453  | 94.8   |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 0       | 0.0    |
-| completed_household_survey                              |         |        |
+| `completed_household_survey`                            |         |        |
 | No                                                      | 88554   | 30.2   |
 | Yes                                                     | 196998  | 67.1   |
 | Not Applicable                                          | 6433    | 2.2    |
 | Missing                                                 | 1602    | 0.5    |
-| completed_person_survey                                 |         |        |
+| `completed_person_survey`                               |         |        |
 | No                                                      | 47898   | 16.3   |
 | Yes                                                     | 234247  | 79.8   |
 | Not Applicable                                          | 6433    | 2.2    |
 | Missing                                                 | 5009    | 1.7    |
-| error                                                   |         |        |
+| `error`                                                 |         |        |
 | No error                                                | 248985  | 84.8   |
 | Not moving                                              | 4391    | 1.5    |
 | Still traveling                                         | 170     | 0.1    |
@@ -227,57 +227,57 @@ Trip list
 | Other error                                             | 5870    | 2.0    |
 | Missing                                                 | 18625   | 6.3    |
 | Not Applicable                                          | 15432   | 5.3    |
-| flag_teleport                                           |         |        |
+| `flag_teleport`                                         |         |        |
 | No                                                      | 262857  | 89.5   |
 | Yes                                                     | 10432   | 3.6    |
 | Missing                                                 | 4866    | 1.7    |
 | Not Applicable                                          | 15432   | 5.3    |
-| copied_trip                                             |         |        |
+| `copied_trip`                                           |         |        |
 | No                                                      | 254244  | 86.6   |
 | Yes                                                     | 23911   | 8.1    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 15432   | 5.3    |
-| analyst_merged_trip                                     |         |        |
+| `analyst_merged_trip`                                   |         |        |
 | No                                                      | 272921  | 93.0   |
 | Yes                                                     | 368     | 0.1    |
 | Missing                                                 | 4866    | 1.7    |
 | Not Applicable                                          | 15432   | 5.3    |
-| analyst_split_trip                                      |         |        |
+| `analyst_split_trip`                                    |         |        |
 | No                                                      | 241670  | 82.3   |
 | Yes                                                     | 31619   | 10.8   |
 | Missing                                                 | 4866    | 1.7    |
 | Not Applicable                                          | 15432   | 5.3    |
-| user_merged_trip                                        |         |        |
+| `user_merged_trip`                                      |         |        |
 | No                                                      | 270264  | 92.1   |
 | Yes                                                     | 7891    | 2.7    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 15432   | 5.3    |
-| user_split_trip                                         |         |        |
+| `user_split_trip`                                       |         |        |
 | No                                                      | 268736  | 91.5   |
 | Yes                                                     | 9419    | 3.2    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 15432   | 5.3    |
-| added_trip                                              |         |        |
+| `added_trip`                                            |         |        |
 | No                                                      | 265311  | 90.4   |
 | Yes                                                     | 12844   | 4.4    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 15432   | 5.3    |
-| nonproxy_derived_trip                                   |         |        |
+| `nonproxy_derived_trip`                                 |         |        |
 | No                                                      | 25859   | 8.8    |
 | Yes                                                     | 8644    | 2.9    |
 | Not Applicable                                          | 21865   | 7.4    |
 | Missing                                                 | 237219  | 80.8   |
-| proxy_added_trip                                        |         |        |
+| `proxy_added_trip`                                      |         |        |
 | No                                                      | 32555   | 11.1   |
 | Yes                                                     | 1811    | 0.6    |
 | Not Applicable                                          | 21865   | 7.4    |
 | Missing                                                 | 237356  | 80.8   |
-| unlinked_transit_trip                                   |         |        |
+| `unlinked_transit_trip`                                 |         |        |
 | No                                                      | 278764  | 95.0   |
 | Yes                                                     | 14823   | 5.0    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 0       | 0.0    |
-| origin_purpose                                          |         |        |
+| `origin_purpose`                                        |         |        |
 | Home                                                    | 70721   | 24.1   |
 | School/Class                                            | 482     | 0.2    |
 | Drop off, pick up, accompany person (Online diary only) | 767     | 0.3    |
@@ -318,7 +318,7 @@ Trip list
 | Participant non-response                                | 14573   | 5.0    |
 | Missing                                                 | 8012    | 2.7    |
 | Not Applicable                                          | 0       | 0.0    |
-| origin_purpose_inferred                                 |         |        |
+| `origin_purpose_inferred`                               |         |        |
 | Home                                                    | 68019   | 23.2   |
 | School/Class                                            | 0       | 0.0    |
 | Drop off, pick up, accompany person (Online diary only) | 0       | 0.0    |
@@ -359,7 +359,7 @@ Trip list
 | Participant non-response                                | 0       | 0.0    |
 | Missing                                                 | 3186    | 1.1    |
 | Not Applicable                                          | 15432   | 5.3    |
-| destination_purpose                                     |         |        |
+| `destination_purpose`                                   |         |        |
 | Home                                                    | 76843   | 26.2   |
 | School/Class                                            | 494     | 0.2    |
 | Drop off, pick up, accompany person (Online diary only) | 779     | 0.3    |
@@ -400,7 +400,7 @@ Trip list
 | Participant non-response                                | 15010   | 5.1    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 0       | 0.0    |
-| destination_purpose_inferred                            |         |        |
+| `destination_purpose_inferred`                          |         |        |
 | Home                                                    | 70921   | 24.2   |
 | School/Class                                            | 0       | 0.0    |
 | Drop off, pick up, accompany person (Online diary only) | 0       | 0.0    |
@@ -441,7 +441,7 @@ Trip list
 | Participant non-response                                | 0       | 0.0    |
 | Missing                                                 | 3186    | 1.1    |
 | Not Applicable                                          | 15432   | 5.3    |
-| travelers                                               |         |        |
+| `travelers`                                             |         |        |
 | 1                                                       | 144171  | 49.1   |
 | 2                                                       | 76386   | 26.0   |
 | 3                                                       | 30866   | 10.5   |
@@ -456,7 +456,7 @@ Trip list
 | Technical error                                         | 0       | 0.0    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 0       | 0.0    |
-| travelers_household                                     |         |        |
+| `travelers_household`                                   |         |        |
 | 1                                                       | 177005  | 60.3   |
 | 2                                                       | 67059   | 22.8   |
 | 3                                                       | 22685   | 7.7    |
@@ -471,7 +471,7 @@ Trip list
 | Technical error                                         | 0       | 0.0    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 0       | 0.0    |
-| travelers_non_household                                 |         |        |
+| `travelers_non_household`                               |         |        |
 | 0                                                       | 233394  | 79.5   |
 | 1                                                       | 29292   | 10.0   |
 | 2                                                       | 8908    | 3.0    |
@@ -482,7 +482,7 @@ Trip list
 | Technical error                                         | 0       | 0.0    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 0       | 0.0    |
-| mode_1                                                  |         |        |
+| `mode_1`                                                |         |        |
 | Walk/jog/wheelchair                                     | 30402   | 10.4   |
 | Personal bicycle                                        | 3692    | 1.3    |
 | Borrowed bicycle                                        | 39      | 0.0    |
@@ -526,7 +526,7 @@ Trip list
 | Technical error                                         | 0       | 0.0    |
 | Participant non-response                                | 15027   | 5.1    |
 | Not Applicable                                          | 0       | 0.0    |
-| mode_2                                                  |         |        |
+| `mode_2`                                                |         |        |
 | Walk/jog/wheelchair                                     | 1164    | 0.4    |
 | Personal bicycle                                        | 115     | 0.0    |
 | Borrowed bicycle                                        | 5       | 0.0    |
@@ -570,7 +570,7 @@ Trip list
 | Technical error                                         | 0       | 0.0    |
 | Participant non-response                                | 0       | 0.0    |
 | Not Applicable                                          | 289536  | 98.6   |
-| mode_3                                                  |         |        |
+| `mode_3`                                                |         |        |
 | Walk/jog/wheelchair                                     | 83      | 0.0    |
 | Personal bicycle                                        | 1       | 0.0    |
 | Borrowed bicycle                                        | 0       | 0.0    |
@@ -614,7 +614,7 @@ Trip list
 | Technical error                                         | 0       | 0.0    |
 | Participant non-response                                | 0       | 0.0    |
 | Not Applicable                                          | 293085  | 99.8   |
-| mode_4                                                  |         |        |
+| `mode_4`                                                |         |        |
 | Walk/jog/wheelchair                                     | 7       | 0.0    |
 | Personal bicycle                                        | 8       | 0.0    |
 | Borrowed bicycle                                        | 0       | 0.0    |
@@ -658,7 +658,7 @@ Trip list
 | Technical error                                         | 0       | 0.0    |
 | Participant non-response                                | 0       | 0.0    |
 | Not Applicable                                          | 293511  | 100.0  |
-| mode_transit_access                                     |         |        |
+| `mode_transit_access`                                   |         |        |
 | Walked or jogged                                        | 534     | 0.2    |
 | Rode a bike                                             | 16      | 0.0    |
 | Drove and parked a car                                  | 15      | 0.0    |
@@ -669,7 +669,7 @@ Trip list
 | Other                                                   | 58      | 0.0    |
 | Not Applicable                                          | 292730  | 99.7   |
 | Missing                                                 | 0       | 0.0    |
-| mode_transit_egress                                     |         |        |
+| `mode_transit_egress`                                   |         |        |
 | Walked or jogged                                        | 540     | 0.2    |
 | Rode a bike                                             | 25      | 0.0    |
 | Drove and parked a car                                  | 20      | 0.0    |
@@ -680,28 +680,28 @@ Trip list
 | Other                                                   | 51      | 0.0    |
 | Not Applicable                                          | 292730  | 99.7   |
 | Missing                                                 | 0       | 0.0    |
-| google_mode                                             |         |        |
+| `google_mode`                                           |         |        |
 | DRIVE                                                   | 344     | 0.1    |
 | TRANSIT                                                 | 6112    | 2.1    |
 | WALK/BIKE                                               | 8431    | 2.9    |
 | Not Applicable                                          | 278700  | 94.9   |
-| driver                                                  |         |        |
+| `driver`                                                |         |        |
 | Driver                                                  | 57705   | 19.7   |
 | Passenger                                               | 60016   | 20.4   |
 | Both (switched drivers during trip)                     | 535     | 0.2    |
 | Missing                                                 | 107117  | 36.5   |
 | Not Applicable                                          | 68214   | 23.2   |
-| toll_road                                               |         |        |
+| `toll_road`                                             |         |        |
 | No                                                      | 10209   | 3.5    |
 | Yes                                                     | 123     | 0.0    |
 | Not Applicable                                          | 283201  | 96.5   |
 | Missing                                                 | 54      | 0.0    |
-| toll_road_express                                       |         |        |
+| `toll_road_express`                                     |         |        |
 | No                                                      | 10255   | 3.5    |
 | Yes                                                     | 77      | 0.0    |
 | Not Applicable                                          | 283201  | 96.5   |
 | Missing                                                 | 54      | 0.0    |
-| parking_location                                        |         |        |
+| `parking_location`                                      |         |        |
 | My own driveway/garage                                  | 53530   | 18.2   |
 | Someone elses driveway                                  | 10047   | 3.4    |
 | Parking lot/garage                                      | 107329  | 36.6   |
@@ -713,7 +713,7 @@ Trip list
 | Participant non-response                                | 14      | 0.0    |
 | Missing                                                 | 1060    | 0.4    |
 | Not Applicable                                          | 68214   | 23.2   |
-| parking_pay_type                                        |         |        |
+| `parking_pay_type`                                      |         |        |
 | Free parking (no cost)                                  | 133986  | 45.6   |
 | Used a parking pass (any type)                          | 6647    | 2.3    |
 | Paid via cash, credit card, or ticket(s)                | 2924    | 1.0    |
@@ -724,12 +724,12 @@ Trip list
 | Participant non-response                                | 19      | 0.0    |
 | Missing                                                 | 5468    | 1.9    |
 | Not Applicable                                          | 143635  | 48.9   |
-| parking_cost_dk                                         |         |        |
+| `parking_cost_dk`                                       |         |        |
 | No                                                      | 2531    | 0.9    |
 | Yes                                                     | 598     | 0.2    |
 | Missing                                                 | 39      | 0.0    |
 | Not Applicable                                          | 290419  | 98.9   |
-| taxi_pay_type                                           |         |        |
+| `taxi_pay_type`                                         |         |        |
 | I paid the fare myself (no reimbursement)               | 1220    | 0.4    |
 | Employer paid (I am reimbursed)                         | 220     | 0.1    |
 | Split/shared fare with other(s)                         | 107     | 0.0    |
@@ -739,12 +739,12 @@ Trip list
 | Participant non-response                                | 0       | 0.0    |
 | Missing                                                 | 20      | 0.0    |
 | Not Applicable                                          | 291524  | 99.3   |
-| taxi_cost_dk                                            |         |        |
+| `taxi_cost_dk`                                          |         |        |
 | No                                                      | 1287    | 0.4    |
 | Yes                                                     | 260     | 0.1    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 292040  | 99.5   |
-| airplane_pay_type                                       |         |        |
+| `airplane_pay_type`                                     |         |        |
 | Personally paid the airfare cost                        | 245     | 0.1    |
 | Employer paid 100%                                      | 197     | 0.1    |
 | Used miles/points to purchase flight                    | 42      | 0.0    |
@@ -754,12 +754,12 @@ Trip list
 | Participant non-response                                | 0       | 0.0    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 293008  | 99.8   |
-| airplane_cost_dk                                        |         |        |
+| `airplane_cost_dk`                                      |         |        |
 | No                                                      | 0       | 0.0    |
 | Yes                                                     | 0       | 0.0    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 293587  | 100.0  |
-| bus_pay_type                                            |         |        |
+| `bus_pay_type`                                          |         |        |
 | Technical error                                         | 0       | 0.0    |
 | Participant non-response                                | 2       | 0.0    |
 | Free (no cost)                                          | 334     | 0.1    |
@@ -769,12 +769,12 @@ Trip list
 | Do not know                                             | 5       | 0.0    |
 | Missing                                                 | 2992    | 1.0    |
 | Not Applicable                                          | 284634  | 97.0   |
-| bus_cost_dk                                             |         |        |
+| `bus_cost_dk`                                           |         |        |
 | No                                                      | 460     | 0.2    |
 | Yes                                                     | 38      | 0.0    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 293089  | 99.8   |
-| rail_pay_type                                           |         |        |
+| `rail_pay_type`                                         |         |        |
 | Free (no cost)                                          | 19      | 0.0    |
 | Used pass (any type)                                    | 250     | 0.1    |
 | Cash, credit card, or ticket(s)                         | 6       | 0.0    |
@@ -784,12 +784,12 @@ Trip list
 | Participant non-response                                | 0       | 0.0    |
 | Missing                                                 | 8678    | 3.0    |
 | Not Applicable                                          | 284634  | 97.0   |
-| rail_cost_dk                                            |         |        |
+| `rail_cost_dk`                                          |         |        |
 | No                                                      | 5       | 0.0    |
 | Yes                                                     | 1       | 0.0    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 293581  | 100.0  |
-| ferry_pay_type                                          |         |        |
+| `ferry_pay_type`                                        |         |        |
 | Free (no cost)                                          | 64      | 0.0    |
 | Used pass (any type)                                    | 5       | 0.0    |
 | Cash, credit card, or ticket(s)                         | 69      | 0.0    |
@@ -797,12 +797,12 @@ Trip list
 | Do not know                                             | 5       | 0.0    |
 | Missing                                                 | 1       | 0.0    |
 | Not Applicable                                          | 293428  | 99.9   |
-| ferry_cost_dk                                           |         |        |
+| `ferry_cost_dk`                                         |         |        |
 | No                                                      | 52      | 0.0    |
 | Yes                                                     | 17      | 0.0    |
 | Missing                                                 | 0       | 0.0    |
 | Not Applicable                                          | 293518  | 100.0  |
-| parkride_lot                                            |         |        |
+| `parkride_lot`                                          |         |        |
 | Lot #16 Poway Rd at Sabre Springs Pkwy                  | 0       | 0.0    |
 | Lot #17 I-8 at Taylor St                                | 0       | 0.0    |
 | Lot #20 I-805 at Governor Dr                            | 0       | 0.0    |
@@ -867,7 +867,7 @@ Trip list
 | Lot #12 Lemon Grove Ave at Lincoln St                   | 0       | 0.0    |
 | Lot #9 I-805 at Sweetwater Rd                           | 0       | 0.0    |
 | Not Applicable                                          | 293585  | 100.0  |
-| parkride_city                                           |         |        |
+| `parkride_city`                                         |         |        |
 | Bonsall                                                 | 0       | 0.0    |
 | Chula Vista                                             | 0       | 0.0    |
 | Descanso                                                | 0       | 0.0    |
