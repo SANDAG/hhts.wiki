@@ -3,7 +3,7 @@ Location tracking data for rMoves trips consisting of two data-sets.
 ## Points: Ordered location point data
 | Field | Description | Valid Count | Missing Count | Pct. Missing |
 | --- | --- | :-: | :-: | :-: |
-| `point_id` | surrogate key ordered by (trip_id_location, collected_at) | 
+| `point_id` | surrogate key ordered by (trip_id_location, collected_at) | 6300600 | 0 | 0 |
 | `trip_id_location` | trip identifier for joining to trip list | 6300600 | 0 | 0 |
 | `collected_at` | datetime of location data collected | 6300600 | 0 | 0 |
 | `accuracy` | location accuracy in meters | 6300600 | 101 | 0 |
