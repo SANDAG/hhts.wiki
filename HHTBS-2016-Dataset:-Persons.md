@@ -374,15 +374,15 @@ Person list
 | 1-3 days per month                                                     | 22      | 0.2    |
 | Less than monthly                                                      | 26      | 0.2    |
 | Never, only takes online classes                                       | 152     | 1.2    |
-| Missing                                                                | 9546    | 76.5   |
-| Not Applicable                                                         | 388     | 3.1    |
+| Missing                                                                | 0       | 0.0    |
+| Not Applicable                                                         | 9934    | 79.7   |
 | `other_school`                                                         |         |        |
 | Never, only 1 school location                                          | 1996    | 16.0   |
 | 1 or more days a week                                                  | 247     | 2.0    |
 | A few times per month                                                  | 95      | 0.8    |
 | Less than monthly                                                      | 200     | 1.6    |
-| Missing                                                                | 9546    | 76.5   |
-| Not Applicable                                                         | 388     | 3.1    |
+| Missing                                                                | 0       | 0.0    |
+| Not Applicable                                                         | 9934    | 79.7   |
 | `school_mode`                                                          |         |        |
 | Drive alone                                                            | 467     | 3.7    |
 | Carpool with only family/household member(s)                           | 1092    | 8.8    |
@@ -399,8 +399,8 @@ Person list
 | Paratransit                                                            | 0       | 0.0    |
 | Taxi or other hired car service (e.g., Lyft, Uber)                     | 7       | 0.1    |
 | Other                                                                  | 26      | 0.2    |
-| Missing                                                                | 9546    | 76.5   |
-| Not Applicable                                                         | 540     | 4.3    |
+| Missing                                                                | 0       | 0.0    |
+| Not Applicable                                                         | 10086   | 80.9   |
 | `daycare_open`                                                         |         |        |
 | Before 6 AM                                                            | 9       | 0.1    |
 | 6:00 AM                                                                | 28      | 0.2    |
