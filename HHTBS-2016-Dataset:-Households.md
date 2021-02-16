@@ -477,3 +477,6 @@ Household list
 | 10+                                                             | 24      | 0.4    |
 | Do not know                                                     | 24      | 0.4    |
 | Missing                                                         | 0       | 0.0    |
+
+
+<a href="#top">Go To Top</a>
