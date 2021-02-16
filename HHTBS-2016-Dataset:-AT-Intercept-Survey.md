@@ -294,3 +294,6 @@ Active Transportation Bicycle Intercept Survey
 | 3 - (Oceanside) - N Coast Highway and Mission Ave (2/06/17 - 2/16/17)                | 0       | 0.0    |
 | 16 - (San Diego - Downtown) - 5th Ave, between Elm St and Fir St (2/06/17 - 2/16/17) | 0       | 0.0    |
 | Missing                                                                              | 0       | 0.0    |
+
+
+<a href="#top">Go To Top</a>
