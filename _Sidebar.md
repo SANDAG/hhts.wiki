@@ -7,5 +7,7 @@
         <li><a href="HHTBS-2016-Dataset-Households">Household List</a></li>
         <li><a href="HHTBS-2016-Dataset-Location-Paths">Trip Location Paths</a></li>
         <li><a href="HHTBS-2016-Dataset-Person-Day-Level-Trip-Diary">Person Day-level Trip Diary</a></li>
+        <li><a href="HHTBS-2016-Dataset-Persons">Person List</a></li>
+        <li><a href="HHTBS-2016-Dataset-Trip-List">Trip List</a></li>
     </ul>
 </details>
