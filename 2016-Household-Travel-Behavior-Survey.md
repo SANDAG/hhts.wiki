@@ -1,4 +1,4 @@
-The 2016 Household Travel Behavior Survey project contains the delivered raw datasets, a Python project providing cleaned datasets, and SQL objects facilitating loading into SANDAGs SQL Server environment. For documentation of the survey process and/or raw results processed outside of this project please see SANDAG and RSG's [Technical Report](https://www.sandag.org/uploads/projectid/projectid_540_26829.pdf) and [Appendix](https://www.sandag.org/uploads/projectid/projectid_540_26830.pdf).
+The 2016 Household Travel Behavior Survey project contains the delivered raw datasets, a Python project providing cleaned datasets, and SQL objects facilitating loading into SANDAGs SQL Server environment. For documentation on the survey process and/or raw results processed outside of this project please see SANDAG and RSG's [Technical Report](https://www.sandag.org/uploads/projectid/projectid_540_26829.pdf) and [Appendix](https://www.sandag.org/uploads/projectid/projectid_540_26830.pdf).
 
 The Python project also includes a utility to load the cleaned household travel behavior survey datasets into SANDAGs SQL Server environment. To run the project
 
