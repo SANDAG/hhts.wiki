@@ -16,10 +16,14 @@ Active Transportation Bicycle Intercept Survey
 | `origin_address` | trip origin address |
 | `origin_latitude` | trip origin latitude |
 | `origin_longitude` | trip origin longitude |
+| `origin_shape` | trip origin shape attribute (EPSG: 2230) |
+| `origin_mgra_13` | trip origin Series 13 MGRA |
 | `destination_purpose` | primary purpose at trip destination |
 | `destination_address` | trip destination address |
 | `destination_latitude` | trip destination latitude |
 | `destination_longitude` | trip destination longitude |
+| `destination_shape` | trip destination shape attribute (EPSG: 2230) |
+| `destination_mgra_13` | trip destination Series 13 MGRA |
 | `distance_beeline` | o-d beeline distance (miles) |
 | `distance_beeline_bin` | o-d beeline distance category |
 | `visit_work` | employed or volunteer/intern; if trip o/d is not work, will visit work before returning home |
@@ -62,10 +66,14 @@ Active Transportation Bicycle Intercept Survey
 | origin_address            |           902 |               0 |            0   |
 | origin_latitude           |           902 |               0 |            0   |
 | origin_longitude          |           902 |               0 |            0   |
+| origin_shape              |           902 |               0 |            0   |
+| origin_mgra_13            |           895 |               7 |            0.8 |
 | destination_purpose       |           900 |               2 |            0.2 |
 | destination_address       |           902 |               0 |            0   |
 | destination_latitude      |           902 |               0 |            0   |
 | destination_longitude     |           902 |               0 |            0   |
+| destination_shape         |           902 |               0 |            0   |
+| destination_mgra_13       |           891 |              11 |            1.2 |
 | distance_beeline          |           902 |               0 |            0   |
 | distance_beeline_bin      |           902 |               0 |            0   |
 | visit_work                |           902 |               0 |            0   |
