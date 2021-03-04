@@ -30,6 +30,7 @@ Household list
 | `latitude` | home location latitude |
 | `longitude` | home location longitude |
 | `shape` | home location shape attribute (EPSG: 2230) |
+| `mgra_13` | home location Series 13 MGRA |
 | `residence_duration` | duration at current residence |
 | `residence_tenure_status` | residence tenure status |
 | `residence_type` | type of residence |
@@ -103,6 +104,7 @@ Household list
 | latitude                   |          6300 |               0 |            0   |
 | longitude                  |          6300 |               0 |            0   |
 | shape                      |          6300 |               0 |            0   |
+| mgra_13                    |          6300 |               0 |            0   |
 | residence_duration         |          6300 |               0 |            0   |
 | residence_tenure_status    |          6300 |               0 |            0   |
 | residence_type             |          6300 |               0 |            0   |
