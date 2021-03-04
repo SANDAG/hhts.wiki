@@ -35,11 +35,13 @@ Trip list
 | `origin_latitude` | origin latitude |
 | `origin_longitude` | origin longitude |
 | `origin_shape` | origin point geometry (EPSG: 2230) |
+| `origin_mgra_13` | origin Series 13 MGRA |
 | `destination_name` | online trip; destination name |
 | `destination_address` | online trip; destination address |
 | `destination_latitude` | destination latitude |
 | `destination_longitude` | destination longitude |
 | `destination_shape` | destination point geometry (EPSG:2230) |
+| `destination_mgra_13` | destination Series 13 MGRA |
 | `origin_purpose` | derived origin purpose |
 | `origin_purpose_other_specify` | derived other origin purpose |
 | `origin_purpose_inferred` | inferred origin purpose based on home, work, and school locations |
@@ -128,11 +130,13 @@ Trip list
 | origin_latitude                   |        293587 |               0 |            0   |
 | origin_longitude                  |        293587 |               0 |            0   |
 | origin_shape                      |        293587 |               0 |            0   |
+| origin_mgra_13                    |        293587 |               0 |            0   |
 | destination_name                  |        293587 |               0 |            0   |
 | destination_address               |        293587 |               0 |            0   |
 | destination_latitude              |        293585 |               2 |            0   |
 | destination_longitude             |        293585 |               2 |            0   |
 | destination_shape                 |        293585 |               2 |            0   |
+| destination_mgra_13               |        293585 |               2 |            0   |
 | origin_purpose                    |        271002 |           22585 |            7.7 |
 | origin_purpose_other_specify      |        293587 |               0 |            0   |
 | origin_purpose_inferred           |        274969 |           18618 |            6.3 |
