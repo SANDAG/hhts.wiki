@@ -60,22 +60,27 @@ Person list
 | `second_home_latitude` | secondary home latitude |
 | `second_home_longitude` | secondary home longitude |
 | `second_home_shape` | secondary home WKT geometry (EPSG:2230) |
+| `second_home_mgra_13` | secondary home Series 13 MGRA |
 | `school_address` | primary school address |
 | `school_latitude` | primary school latitude |
 | `school_longitude` | primary school longitude |
 | `school_shape` | primary school WKT geometry (EPSG: 2230) |
+| `school_mgra_13` | primary school Series 13 MGRA |
 | `second_school_address` | secondary school address |
 | `second_school_latitude` | secondary school latitude |
 | `second_school_longitude` | secondary school longitude |
 | `second_school_shape` | secondary school WKT geometry (EPSG: 2230) |
+| `second_school_mgra_13` | secondary school Series 13 MGRA |
 | `work_address` | primary work address |
 | `work_latitude` | primary work latitude |
 | `work_longitude` | primary work longitude |
 | `work_shape` | primary work WKT geometry (EPSG:2230) |
+| `work_mgra_13` | primary work Series 13 MGRA |
 | `second_work_address` | secondary work address |
 | `second_work_latitude` | secondary work latitude |
 | `second_work_longitude` | secondary work longitude |
 | `second_work_shape` | secondary work WKT geometry (EPSG:2230) |
+| `second_work_mgra_13` | secondary work Series 13 MGRA |
 | `smartphone_type` | age 16+ smartphone type owned |
 | `smartphone_age` | qualified smartphone obtained in past four years |
 | `smartphone_child` | age 16-17 with qualified smartphone, allowed to use rMove |
@@ -152,22 +157,27 @@ Person list
 | second_home_latitude                  |           356 |           12116 |           97.1 |
 | second_home_longitude                 |           356 |           12116 |           97.1 |
 | second_home_shape                     |           356 |           12116 |           97.1 |
+| second_home_mgra_13                   |           346 |           12126 |           97.2 |
 | school_address                        |         12472 |               0 |            0   |
 | school_latitude                       |          2386 |           10086 |           80.9 |
 | school_longitude                      |          2386 |           10086 |           80.9 |
 | school_shape                          |          2386 |           10086 |           80.9 |
+| school_mgra_13                        |          2367 |           10105 |           81   |
 | second_school_address                 |         12472 |               0 |            0   |
 | second_school_latitude                |           247 |           12225 |           98   |
 | second_school_longitude               |           247 |           12225 |           98   |
 | second_school_shape                   |           247 |           12225 |           98   |
+| second_school_mgra_13                 |           245 |           12227 |           98   |
 | work_address                          |         12472 |               0 |            0   |
 | work_latitude                         |          4905 |            7567 |           60.7 |
 | work_longitude                        |          4905 |            7567 |           60.7 |
 | work_shape                            |          4905 |            7567 |           60.7 |
+| work_mgra_13                          |          4810 |            7662 |           61.4 |
 | second_work_address                   |         12472 |               0 |            0   |
 | second_work_latitude                  |           606 |           11866 |           95.1 |
 | second_work_longitude                 |           606 |           11866 |           95.1 |
 | second_work_shape                     |           606 |           11866 |           95.1 |
+| second_work_mgra_13                   |           579 |           11893 |           95.4 |
 | smartphone_type                       |         10482 |            1990 |           16   |
 | smartphone_age                        |          7737 |            4735 |           38   |
 | smartphone_child                      |           133 |           12339 |           98.9 |
