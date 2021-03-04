@@ -4,7 +4,7 @@ The Python project also includes a utility to load the cleaned household travel 
 
 * Pull the hhts repository from GitHub into your local environment making sure to select the release branch corresponding to the household travel behavior survey of interest
 * Update the main.py file located in the python folder to point at the correct SQL Server instance and database containing the SQL objects created by the hhtbs2016Objects.sql file in the sql folder
-* Use the environment.yml file located in the python folder to create the hhtbs2016 Python virtual environment and set as the project interpreter
+* Use the environment.yml file located in the python folder to create the hhtbs2016 Python virtual environment and set as the project interpreter. For more information see [Managing environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 * Run python\main.py directly from the python folder
 
 Note that the Python project can be easily altered to output cleaned datasets to flat-file destinations instead of SANDAGs SQL environment.
