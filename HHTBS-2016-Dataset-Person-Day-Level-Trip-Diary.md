@@ -37,6 +37,7 @@ Person day-level trip diary
 | `deliver_package` | all rMoves, first adult answer online diary; received mailed packages on travel date |
 | `deliver_food` | all rMoves, first adult answer online diary; had food delivered on travel date |
 | `deliver_work` | all rMoves, first adult answer online diary; someone came to house to do service/work on travel date |
+| `weight_household_456x` | household weight recommended for use |
 | `weight_household_multiday_factor` | household multi-day weight factor |
 | `weight_person_multiday_456x` | factored person-day weight |
 
@@ -78,6 +79,7 @@ Person day-level trip diary
 | deliver_package                  |         48010 |           14387 |           23.1 |
 | deliver_food                     |         48010 |           14387 |           23.1 |
 | deliver_work                     |         48011 |           14386 |           23.1 |
+| weight_household_456x            |         61179 |            1218 |            2   |
 | weight_household_multiday_factor |         61179 |            1218 |            2   |
 | weight_person_multiday_456x      |         61179 |            1218 |            2   |
 
