@@ -1,5 +1,7 @@
 Person list
 
+SQL Table: [hhtbs2016].[persons]
+
 ## Dataset Fields
 | Field | Description | 
 | --- | --- |
