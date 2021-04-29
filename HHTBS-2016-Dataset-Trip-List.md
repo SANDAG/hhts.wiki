@@ -1,5 +1,7 @@
 Trip list
 
+SQL Table: [hhtbs2016].[trips]
+
 ## Dataset Fields
 | Field | Description | 
 | --- | --- |
