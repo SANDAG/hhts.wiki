@@ -1,4 +1,5 @@
 Active Transportation Bicycle Intercept Survey
+SQL Table: [hhtbs2016].[intercept]
 
 
 ## Dataset Fields
