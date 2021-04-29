@@ -1,5 +1,7 @@
 Location tracking data for rMoves trips consisting of two data-sets.
 
+SQL Tables: [hhtbs2016].[location_lines] and [hhtbs2016].[location_points]
+
 ## Points: Ordered location point data
 | Field | Description | Valid Count | Missing Count | Pct. Missing |
 | --- | --- | :-: | :-: | :-: |
