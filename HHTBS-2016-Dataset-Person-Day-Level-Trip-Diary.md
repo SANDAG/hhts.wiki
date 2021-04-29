@@ -1,5 +1,7 @@
 Person day-level trip diary
 
+SQL Table: [hhtbs2016].[day]
+
 ## Dataset Fields
 | Field | Description | 
 | --- | --- |
