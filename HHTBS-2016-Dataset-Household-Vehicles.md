@@ -1,5 +1,7 @@
 Household Vehicles List
 
+SQL Table: [hhtbs2016].[vehicles]
+
 ## Dataset Fields
 | Field | Description | Valid Count | Missing Count | Pct. Missing |
 | --- | --- | :-: | :-: | :-: |
