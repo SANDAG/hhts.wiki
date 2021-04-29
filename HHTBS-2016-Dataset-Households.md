@@ -1,5 +1,7 @@
 Household list
 
+SQL Table: [hhtbs2016].[households]
+
 ## Dataset Fields
 | Field | Description | 
 | --- | --- |
