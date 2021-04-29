@@ -1,5 +1,7 @@
 Household Cross Border Trip list
 
+SQL Table: [hhtbs2016].[border_trips]
+
 ## Dataset Fields
 | Field | Description | Valid Count | Missing Count | Pct. Missing |
 | --- | --- | :-: | :-: | :-: |
